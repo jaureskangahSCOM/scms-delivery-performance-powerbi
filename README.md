@@ -27,14 +27,19 @@ The data covers **10,324 delivery lines** worth **$1.63 billion**, delivered to 
 
 Each page opens with a headline sentence written by a DAX measure, so it updates when you change a filter.
 
+### Executive Overview
 <img width="916" height="518" alt="Executive Overview" src="https://github.com/user-attachments/assets/5008d093-7869-4531-adf6-8de2f970de77" />
 
+### Delivery Reliability
 <img width="917" height="524" alt="Delivery Reliability" src="https://github.com/user-attachments/assets/09a5e174-0bbd-4d46-9111-76aac710613c" />
 
+### Freight and Shipping Cost
 <img width="916" height="521" alt="Freight and Shipping Cost" src="https://github.com/user-attachments/assets/2c01a6ea-e7da-4c15-94fb-b3d574ee3ed0" />
 
+### Vendors and Prices
 <img width="919" height="523" alt="Vendors and Prices" src="https://github.com/user-attachments/assets/854250bf-f031-47b6-b8d1-f84ca34221c0" />
 
+### Country Performance
 <img width="917" height="523" alt="Country Performance" src="https://github.com/user-attachments/assets/b7f461ce-ab7f-4d5a-877e-8a7ba96895be" />
 
 ## Explore the report
