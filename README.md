@@ -4,6 +4,8 @@ A five-page Power BI report on nine years of HIV medicine and test kit deliverie
 
 The data covers **10,324 delivery lines** worth **$1.63 billion**, delivered to **43 countries** between May 2006 and September 2015.
 
+**[Open the interactive report](https://app.powerbi.com/view?r=eyJrIjoiM2Y5NzA3NTAtMzQxMC00ZTZiLWFkYzktMGYwZDZlNDU3NWRmIiwidCI6ImUyNDRkYTk4LWU1MTAtNDk1OC1iNzc4LTU2YTdkZGMzM2ZlNSJ9)** (in the browser, no account or installation needed)
+
 ## Key findings
 
 - **Most deliveries are on time.** 88.5% of lines arrived on or before the scheduled date.
@@ -27,7 +29,7 @@ Each page opens with a headline sentence written by a DAX measure, so it updates
 
 <img width="916" height="518" alt="Executive Overview" src="https://github.com/user-attachments/assets/5008d093-7869-4531-adf6-8de2f970de77" />
 
-<img width="917" height="524" alt="Delivery Reliabilty" src="https://github.com/user-attachments/assets/09a5e174-0bbd-4d46-9111-76aac710613c" />
+<img width="917" height="524" alt="Delivery Reliability" src="https://github.com/user-attachments/assets/09a5e174-0bbd-4d46-9111-76aac710613c" />
 
 <img width="916" height="521" alt="Freight and Shipping Cost" src="https://github.com/user-attachments/assets/2c01a6ea-e7da-4c15-94fb-b3d574ee3ed0" />
 
@@ -35,14 +37,11 @@ Each page opens with a headline sentence written by a DAX measure, so it updates
 
 <img width="917" height="523" alt="Country Performance" src="https://github.com/user-attachments/assets/b7f461ce-ab7f-4d5a-877e-8a7ba96895be" />
 
-## Open the report
+## Explore the report
 
-You need Windows and a recent version of Power BI Desktop.
+**[Open the interactive report](https://app.powerbi.com/view?r=eyJrIjoiM2Y5NzA3NTAtMzQxMC00ZTZiLWFkYzktMGYwZDZlNDU3NWRmIiwidCI6ImUyNDRkYTk4LWU1MTAtNDk1OC1iNzc4LTU2YTdkZGMzM2ZlNSJ9)**, then use the filters at the top right of each page. The headline sentence and the figures update with your selection.
 
-1. Clone or download this repository.
-2. Open `SCMS_Delivery_Project.pbip`.
-3. Go to **Home > Transform data > Edit parameters** and set `SourceFilePath` to the full path of `SCMS_Delivery_History_Dataset.csv` on your computer.
-4. Click **Home > Refresh**. The report is empty until you do this, because the data cache is not stored in the repository.
+The Power BI project files and the source data are not in this repository.
 
 ## Data model
 
@@ -67,17 +66,6 @@ A star schema, built from the single CSV file with Power Query:
 - **Regions** were added for this report. They are not in the source data.
 - **Targets** are not in the source data either, so KPIs compare with the previous year.
 
-## Repository structure
-
-```text
-SCMS_Delivery_Project.pbip             Open this file in Power BI Desktop
-SCMS_Delivery_Project.Report/          Pages, visuals and theme (PBIR)
-SCMS_Delivery_Project.SemanticModel/   Tables, relationships and measures (TMDL)
-SCMS_Delivery_History_Dataset.csv      Source data
-_brief/report-spec.md                  Design and measure specification
-```
-
 ## Data source
 
 The SCMS Delivery History dataset covers shipments made by the Supply Chain Management System (SCMS), a program funded by the United States government through PEPFAR and administered by USAID.
-<img width="916" height="518" alt="Executive Overview" src="https://github.com/user-attachments/assets/60735722-5ddc-43d8-a15a-1ff670ac1601" />
